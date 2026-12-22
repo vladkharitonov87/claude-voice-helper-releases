@@ -18,7 +18,7 @@ Say the wake name («Claude», or «Клод» in Russian), dictate your request
 
 <sub>The <code>voice-helper-for-claude-&lt;version&gt;-setup.exe</code> file in the <b>Assets</b> section ·
 <a href="https://github.com/vladkharitonov87/claude-voice-helper-releases/releases">Release history</a> ·
-<a href="https://voice-helper-site.pages.dev">Website</a></sub>
+<a href="https://voice-helper-for-claude.com">Website</a></sub>
 
 </div>
 
