@@ -123,6 +123,7 @@ What changed in each version is in the [release history](https://github.com/vlad
 - The text itself is dictated by Claude's built-in voice input — the helper presses its buttons and, when you say «send», briefly reads the input field to drop that word.
 - The only internet access is the update check and the download of the update from GitHub, and, only when you press **Download** in the settings, one download of the speech model from Hugging Face. No accounts, no telemetry.
 - The log is stored on your computer only and does not contain the dictated text; it lists the commands, the last words heard when a «stop» is rejected and, for the folder and session commands, the words you said and the names found.
+- Requests that were not understood can be kept in a separate text file, `%LocalAppData%\ClaudeVoiceHelper\refused-phrases.txt`, to see which words are missing. This is off until you turn it on in **Settings → Voice commands**; the file has no sound and no dictated text, never leaves your computer and is limited to 256 KB.
 
 ## Uninstalling
 
