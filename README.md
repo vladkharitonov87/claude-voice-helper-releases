@@ -122,7 +122,7 @@ What changed in each version is in the [release history](https://github.com/vlad
 - Commands are recognized locally ([Vosk](https://alphacephei.com/vosk/) and, for commands in your own words, [GigaAM](https://huggingface.co/ai-babai/gigaam-v4-onnx)) — audio never leaves your computer and is not saved.
 - The text itself is dictated by Claude's built-in voice input — the helper presses its buttons and, when you say «send», briefly reads the input field to drop that word.
 - The only internet access is the update check and the download of the update from GitHub, and, only when you press **Download** in the settings, one download of the speech model from Hugging Face. No accounts, no telemetry.
-- The log is stored on your computer only and does not contain the dictated text; it lists the commands, the last words heard when a «stop» is rejected, the text of a request that was not understood and, for the folder and session commands, the words you said and the names found.
+- The log is stored on your computer only and does not contain the dictated text; it lists the commands, the last words heard when a «stop» is rejected and, for the folder and session commands, the words you said and the names found.
 
 ## Uninstalling
 
