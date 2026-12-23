@@ -38,7 +38,8 @@ Say the wake name («Claude», or «Клод» in Russian), dictate your request
 - ↩️ **Cancels and stops.** «cancel» clears the input field, «stop» interrupts Claude's reply.
 - 🔇 **Turns Claude's microphone off** after every command, so Claude does not hear anything extra.
 - 🔒 **Recognizes commands on your computer**, offline: no audio is sent anywhere.
-- 🧭 **Moves around Claude.** A new chat, choosing a folder, switching to a session and showing the limits of your account — all by voice (see the table below).
+- 🧭 **Moves around Claude.** A new chat, choosing a folder, switching to a session, showing the limits of your account and opening Claude's settings — all by voice (see the table below).
+- 💬 **Understands your own words** (optional). «Claude, start a new session», «show my limits», «go to the folder …» — download the speech model once in the settings and say commands the way you like; the exact words keep working without it. If a request is not a command, the helper shows what it heard and does nothing.
 - 🎯 **Learns not to react to look-alike words.** Words that sound like the name («cloud», «холод») are picked automatically as exceptions, and you can add a word to them straight from the tray menu after a false start. The «Check the word» button shows what the app hears when you say a word.
 - ⏸️ **Pauses on a hotkey.** Pause and resume listening from the tray menu or with a hotkey (Ctrl + Alt + V by default; a key, a combination, or the middle/side mouse button — set in the settings).
 - 🟢 **Shows its state** with the tray icon: listening, recording, no microphone, paused.
@@ -61,9 +62,17 @@ The words below are the defaults of each dictation language; all of them can be 
 | **«Claude, choose folder»** and a folder name | **«Клод, выбор папки»** and a folder name | On the new session screen, pick the folder you named from Claude's folder list; if none sounds like it, you get a notice and can choose by hand |
 | **«Claude, switch to session»** and a few words of a title | **«Клод, переключись на сессию»** and a few words of a title | In the Claude sidebar, switch to the session whose title sounds like the words you said; if several fit, the topmost one is chosen, if none fits, nothing happens |
 | **«Claude, limits»** | **«Клод, лимиты»** | Opens Claude's own limits card (the plan, the session and weekly usage, when they reset) in the Claude window you were in last (the installed Claude and a portable copy can be different accounts) and closes it by itself after a few seconds, 5 by default; the delay is set in the voice commands settings. Works from any app, as long as a Claude window has had the focus since the helper started. If Claude runs as administrator, the helper offers to restart itself with the same rights |
+| **«Claude, close limits»** | **«Клод, закрой лимиты»** | Closes the limits card right away |
+| **«Claude, open settings»**, **«Claude, close settings»** | **«Клод, открой настройки»**, **«Клод, закрой настройки»** | Opens and closes the settings of the Claude app |
+
+**In your own words.** In **Settings → Voice commands**, download the speech model (242 MB, once) and turn on
+**Say commands in your own words**. Then say the name and the request in one go: «Claude, create a new chat»,
+«Claude, switch to the session release notes». Every word has to make sense for the command, so «Claude, fix the settings
+page» runs nothing. «send» and «cancel» are always exact words. The model works offline and takes about 360 MB of memory
+while it is on.
 
 While recording, «send» and «cancel» also work without the name. Starting a recording, stopping
-a reply, a new chat, choosing a folder and switching a session work only when the Claude window is active, so a random phrase in a conversation will not
+a reply, a new chat, choosing a folder, switching a session and opening or closing Claude's settings work only when the Claude window is active, so a random phrase in a conversation will not
 trigger anything in the background. All words and delays can be changed in the settings, **Voice commands**
 («Голосовые команды») section.
 
@@ -96,7 +105,8 @@ the settings). Click the icon to open the settings.
 | Command language | English or Russian — chosen in the settings (Russian by default) |
 | Interface language | English or Russian — chosen in the settings |
 
-There is nothing else to install: speech recognition and everything else needed are included in the installer.
+There is nothing else to install: speech recognition and everything else needed are included in the installer. Only the optional
+model for commands in your own words is downloaded separately, from the settings.
 
 ## Updating
 
@@ -109,10 +119,10 @@ What changed in each version is in the [release history](https://github.com/vlad
 
 ## Privacy
 
-- Commands are recognized locally ([Vosk](https://alphacephei.com/vosk/)) — audio never leaves your computer and is not saved.
+- Commands are recognized locally ([Vosk](https://alphacephei.com/vosk/) and, for commands in your own words, [GigaAM](https://huggingface.co/ai-babai/gigaam-v4-onnx)) — audio never leaves your computer and is not saved.
 - The text itself is dictated by Claude's built-in voice input — the helper presses its buttons and, when you say «send», briefly reads the input field to drop that word.
-- The only internet access is the update check and the download of the update from GitHub. No accounts, no telemetry.
-- The log is stored on your computer only and does not contain the dictated text; it lists the commands, the last words heard when a «stop» is rejected and, for the folder and session commands, the words you said and the names found.
+- The only internet access is the update check and the download of the update from GitHub, and, only when you press **Download** in the settings, one download of the speech model from Hugging Face. No accounts, no telemetry.
+- The log is stored on your computer only and does not contain the dictated text; it lists the commands, the last words heard when a «stop» is rejected, the text of a request that was not understood and, for the folder and session commands, the words you said and the names found.
 
 ## Uninstalling
 
